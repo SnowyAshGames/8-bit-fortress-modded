@@ -31,7 +31,7 @@ The original has only letters, digits and `` !"#$%&'()*+,.?@_``. Missing ASCII i
 
 ## Editing the font
 
-Edit `src/8-bit-fortress.png` in any pixel editor, then build. The sheet is a grid of cells, 16 per row, and a cell's position decides its character; look it up in `src/layout.txt`.
+Edit `src/8-bit-fortress.png` in any pixel editor, then build. The sheet is a grid of cells, 16 per row, and a cell's position decides its character; look it up in `src/layout.txt`. The rows are ASCII, Latin-1 (0xA0-0xFF) and the arrows (U+2190-U+219F: `← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙` and six more); to add a row of other characters, add its first code point to `SHEET_ROWS` in `tools/layout.py`, add a row of missing cells to the bottom of the sheet and run `tools/write_reference.py`.
 
 Each cell is 12 pixels wide and 9 tall: 7 rows above the baseline, 1 below it (tinted blue) and a gray marker row at the bottom. Colors must be exact:
 

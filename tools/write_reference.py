@@ -48,7 +48,7 @@ def main():
 
 
 def header_line(label, column_text):
-    return f"{label:<10}" + "".join(f"{column_text(column):<{COLUMN_TEXT_WIDTH}}" for column in range(layout.COLUMNS)).rstrip()
+    return f"{label:<12}" + "".join(f"{column_text(column):<{COLUMN_TEXT_WIDTH}}" for column in range(layout.COLUMNS)).rstrip()
 
 
 def cell_label(code):
