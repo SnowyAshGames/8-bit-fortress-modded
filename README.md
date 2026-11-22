@@ -70,7 +70,7 @@ python tools/preview.py
 
 ## Changes from the original
 
-Added `` - / : ; < = > [ \ ] ^ ` { | } ~``, so all printable ASCII is covered, and redrew `%`, `&`, `+`, `,`, `<`, `>` and `@`. Added the arrows `← ↑ → ↓`.
+Added `` - / : ; < = > [ \ ] ^ ` { | } ~``, so all printable ASCII is covered, and redrew `%`, `&`, `+`, `,`, `<`, `>`, `@` and `Q`. Added `° · × ÷` and the arrows `← ↑ → ↓`.
 
 Converting to whole pixels changed:
 

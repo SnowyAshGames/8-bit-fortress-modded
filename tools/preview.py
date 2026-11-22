@@ -24,12 +24,13 @@ LINES = [
     "abcdefghijklmnopqrstuvwxyz",
     "0123456789",
     "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~",
-    "←↑→↓",
+    "°·×÷ ←↑→↓",
     "",
     "Five big quacking zephyrs jolt my wax bed.",
     "The quick brown fox jumps over the lazy dog!",
     "x = (a + b) / 2;  y <= 10 - z  {[100%]}",
     "Level 2→3, go ↑ or ↓, then ←",
+    "3 × 4 ÷ 2 = 6 · 90°",
 ]
 
 TEXT_COLOR = (0, 0, 0)
