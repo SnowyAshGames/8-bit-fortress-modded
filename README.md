@@ -70,7 +70,7 @@ python tools/preview.py
 
 ## Changes from the original
 
-Added `` - / : ; < = > [ \ ] ^ ` { | } ~``, so all printable ASCII is covered, and redrew `%`, `&`, `+`, `,`, `<`, `>`, `@` and `Q`. Added `° · × ÷` and the arrows `← ↑ → ↓`.
+Added `` - / : ; < = > [ \ ] ^ ` { | } ~``, so all printable ASCII is covered, and redrew `%`, `&`, `+`, `,`, `<`, `>`, `@` and `Q`. Narrowed `i` from 3 to 2 pixels, without its blank left column, to space like `l` and `!`. Added `° · × ÷` and the arrows `← ↑ → ↓`.
 
 Converting to whole pixels changed:
 
